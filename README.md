@@ -37,7 +37,7 @@
 
 ## Lataaminen ja käyttöönotto
 
-1. Avaa [uusin julkaisu](https://github.com/JaniHeikkila/Englanti-Sanasto/releases/latest).
+1. Avaa [uusin julkaisu](https://github.com/JaniHeikkila/EnglantiSanasto/releases/latest).
 2. Lataa julkaisun liitteenä oleva Windows ZIP.
 3. Pura ZIP kokonaan omaan kansioonsa.
 4. Käynnistä EnglantiSanastoV3.exe.
