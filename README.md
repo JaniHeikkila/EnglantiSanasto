@@ -9,15 +9,18 @@
 
 ### Etusivu
 
-<img src="./N%C3%A4ytt%C3%B6kuva%202026-12-16%20133019.png" alt="Englannin sanasto -sovelluksen etusivu, edistymistilastot ja harjoittelun aloitus." width="100%">
+<img width="1476" height="1015" alt="Näyttökuva 2026-12-16 133019" src="https://github.com/user-attachments/assets/33db9989-2232-4a21-a6cd-2cf3818860a2" />
+
 
 ### Sanaston osiot
 
-<img src="./N%C3%A4ytt%C3%B6kuva%202026-12-16%20133058.png" alt="Sovelluksen 60 sanasto-osion valintanäkymä." width="100%">
+<img width="1477" height="1016" alt="Näyttökuva 2026-12-16 133058" src="https://github.com/user-attachments/assets/fd936ddf-2ace-47bf-b83b-b30ae3a7f537" />
+
 
 ### Harjoittelu
 
-<img src="./N%C3%A4ytt%C3%B6kuva%202026-12-16%20133127.png" alt="Englanti–suomi-harjoitus, jossa sana chest käännetään suomeksi." width="100%">
+<img width="1472" height="1015" alt="Näyttökuva 2026-12-16 133127" src="https://github.com/user-attachments/assets/d6af8acd-8607-4717-9668-36e8ba5750bd" />
+
 
 ## Ominaisuudet
 
