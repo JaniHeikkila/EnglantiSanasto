@@ -3,7 +3,7 @@
 
 **Englannin sanasto** on Windows-työpöytäsovellus englannin sanaston harjoitteluun. Harjoittele englannista suomeen tai suomesta englantiin, kertaa vaikeita sanoja ja seuraa edistymistäsi.
 
-> **Lataa ohjelma:** [Avaa uusin GitHub Release](https://github.com/JaniHeikkila/Englanti-Sanasto/releases/latest). Lataa julkaisun ZIP-tiedosto ja pura se kokonaan ennen käynnistämistä.
+> **Lataa ohjelma:** [Avaa uusin GitHub Release](https://github.com/JaniHeikkila/EnglantiSanasto/releases/latest). Lataa julkaisun ZIP-tiedosto ja pura se kokonaan ennen käynnistämistä.
 
 ## Kuvia sovelluksesta
 
