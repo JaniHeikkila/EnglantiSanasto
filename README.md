@@ -76,7 +76,7 @@ Tarkastetusta sovelluskoodista ei löytynyt käyttäjätiliä, telemetriaa tai p
 
 ## Versiohistoria
 
-Avaa [GitHub Releases](https://github.com/JaniHeikkila/Englanti-Sanasto/releases) nähdäksesi julkaistut versiot, muutoskuvaukset ja ladattavat ohjelmapaketit. Uusi ohjelmaversio julkaistaan tekemällä GitHubissa uusi tagitettu Release ja liittämällä siihen Windows ZIP.
+Avaa [GitHub Releases](https://github.com/JaniHeikkila/EnglantiSanasto/releases) nähdäksesi julkaistut versiot, muutoskuvaukset ja ladattavat ohjelmapaketit. Uusi ohjelmaversio julkaistaan tekemällä GitHubissa uusi tagitettu Release ja liittämällä siihen Windows ZIP.
 
 Nykyisen koontipaketin nimi on EnglantiSanastoV3. Projektissa ei ole määritelty erillistä semanttista versionumerointia.
 
